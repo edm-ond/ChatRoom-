@@ -1,0 +1,100 @@
+:root{
+  --bg:#0f1724;
+  --card:#071022;
+  --accent:#22c1c3;
+  --muted:#9fb0c2;
+  --glass: rgba(255,255,255,0.03);
+  --white: #e6eef6;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background: linear-gradient(180deg,#071021 0%, #0f1b2a 100%);
+  color:var(--white);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.page{width:100%;max-width:480px}
+
+.brand{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  margin-bottom:18px;
+}
+.logo{
+  width:56px;
+  height:56px;
+  border-radius:12px;
+  background:linear-gradient(135deg,var(--accent),#5dd6df);
+  display:inline-block;
+  box-shadow:0 6px 18px rgba(2,6,23,0.6);
+}
+.brand h1{margin:0;font-size:20px}
+.tag{margin:0;color:var(--muted);font-size:13px}
+
+/* card */
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:14px;
+  padding:18px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  border:1px solid rgba(255,255,255,0.03);
+}
+
+.card h2{margin:0 0 8px 0;font-size:18px}
+.hint{margin:0 0 12px 0;color:var(--muted);font-size:13px}
+
+/* inputs */
+.field{display:block;margin:10px 0}
+.field span{display:block;color:var(--muted);font-size:13px;margin-bottom:6px}
+input[type="tel"], input[type="text"]{
+  width:100%;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.04);
+  background:var(--glass);
+  color:var(--white);
+  outline:none;
+  font-size:15px;
+}
+
+/* buttons */
+.row{display:flex;gap:8px;margin:10px 0}
+.btn{
+  padding:10px 14px;
+  border-radius:10px;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+  background:transparent;
+  color:var(--white);
+}
+.btn.primary{
+  background:linear-gradient(90deg,var(--accent),#5dd6df);
+  color:#042027;
+  box-shadow:0 6px 18px rgba(34,193,195,0.12);
+}
+.btn.ghost{
+  border:1px solid rgba(255,255,255,0.04);
+}
+
+.btn.full{width:100%}
+
+/* helper */
+.muted{display:block;margin-top:12px;color:var(--muted);font-size:12px;text-align:center}
+.foot{text-align:center;margin-top:12px;color:var(--muted);font-size:13px}
+
+/* responsive tweaks */
+@media (max-width:420px){
+  .card{padding:14px}
+  .brand h1{font-size:18px}
+}
